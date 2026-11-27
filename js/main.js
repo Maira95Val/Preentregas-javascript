@@ -47,7 +47,7 @@ while(Number(volumen) === 0 ||  Number.isNaN(volumen)){
 tiempo = Number(prompt("Ingresá el tiempo en horas en que se debe administrar.\n (solo numeros)."));
 while(Number(tiempo) === 0 || Number.isNaN(tiempo)){
     if(Number(tiempo) === 0){
-        alert("No ingresó ningún valor")
+        alert("No ingresó ningún valor");
         finalizar(tiempo);
     }else{
         alert("Error.\nIngresá solamente números");
@@ -58,7 +58,7 @@ while(Number(tiempo) === 0 || Number.isNaN(tiempo)){
 tipoDeGota = Number(prompt("¿Qué tipo de guia de suero deseas calcular? (Solo números).\n\n 1 Macrogoteo.\n 2 Microgoteo.\n "));
 while(Number(tipoDeGota) === 0 || Number.isNaN(tipoDeGota)){
     if(Number(tipoDeGota) === 0){
-        alert("No ingresó ningún valor")
+        alert("No ingresó ningún valor");
         finalizar(tipoDeGota);
     }else{
         alert("Error.\nIngresá solamente números");
@@ -74,8 +74,8 @@ switch(tipoDeGota){
 
         resultEntero = parseInt(resultado);
 
-        calculo = redondeoResult(resultado, resultEntero)
-        alert("La velocidad de infusión en macrogotas es de " + calculo + " gotas/min.")
+        calculo = redondeoResult(resultado, resultEntero);
+        alert("La velocidad de infusión en macrogotas es de " + calculo + " gotas/min.");
 
         seguirCalculando = parseInt(prompt("Deseas calcular otra guia de Suero? \n\n - Ingrese 1 si desea continuar. \n - Cualquier caracter para finalizar."));
 
@@ -93,8 +93,8 @@ switch(tipoDeGota){
         resultEntero = parseInt(resultado);
         console.log(resultEntero);
 
-        calculo = redondeoResult(resultado, resultEntero)
-        alert("La velocidad de infusión en microgotas es de " + calculo + " gotas/min.")
+        calculo = redondeoResult(resultado, resultEntero);
+        alert("La velocidad de infusión en microgotas es de " + calculo + " gotas/min.");
 
         seguirCalculando = parseInt(prompt("Deseas calcular otra guia de Suero?\n\n - Ingrese 1 si desea continuar. \n - Cualquier caracter para finalizar."));
 
